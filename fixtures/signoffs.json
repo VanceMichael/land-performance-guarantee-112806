@@ -1,0 +1,57 @@
+[
+  {
+    "id": "IN4",
+    "facility": "D3",
+    "uses": [
+      "cultivation",
+      "storage"
+    ],
+    "parcels": [
+      "P1",
+      "P2"
+    ],
+    "effective": "2026-12-12"
+  },
+  {
+    "id": "IN5",
+    "supersedes": "IN4",
+    "facility": "D3",
+    "uses": [
+      "storage"
+    ],
+    "parcels": [
+      "P1",
+      "P2"
+    ],
+    "effective": "2026-12-19"
+  },
+  {
+    "id": "OP5",
+    "operator": "OP1",
+    "parcel": "P1",
+    "uses": [
+      "cultivation"
+    ],
+    "acceptOn": "2026-12-14"
+  },
+  {
+    "id": "IN8",
+    "facility": "D4",
+    "uses": [
+      "storage"
+    ],
+    "parcels": [
+      "P3"
+    ],
+    "effective": "2026-12-12"
+  },
+  {
+    "id": "OP8",
+    "operator": "OP2",
+    "parcel": "P3",
+    "uses": [
+      "storage"
+    ],
+    "acceptOn": "2026-12-14"
+  }
+]

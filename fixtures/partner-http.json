@@ -1,0 +1,45 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/guarantees/GB1/releases",
+      "request": {
+        "ref": "GR4",
+        "obligation": "L1",
+        "fen": 800000
+      },
+      "responses": [
+        [
+          202,
+          {
+            "ref": "GR4",
+            "effect": "unknown"
+          }
+        ]
+      ],
+      "notes": "担保方按 ref 对账，只有 applied 或 stopped 表示明确结果。"
+    },
+    {
+      "method": "GET",
+      "path": "/guarantees/GB1/releases/GR4",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "effect": "unknown"
+          }
+        ],
+        [
+          200,
+          {
+            "effect": "applied",
+            "fen": 800000,
+            "executedOn": "2026-12-18"
+          }
+        ]
+      ],
+      "notes": "请求受理时间与实际释放生效时间分开。"
+    }
+  ]
+}

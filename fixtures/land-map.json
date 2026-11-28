@@ -1,0 +1,49 @@
+{
+  "parcels": {
+    "P1": {
+      "owner": "OLD",
+      "future": "OP1",
+      "uses": [
+        "cultivation"
+      ],
+      "facilities": [
+        "D3"
+      ]
+    },
+    "P2": {
+      "owner": "OLD",
+      "future": "OP2",
+      "uses": [
+        "storage"
+      ],
+      "facilities": [
+        "D3"
+      ]
+    },
+    "P3": {
+      "owner": "OLD",
+      "future": "OP2",
+      "uses": [
+        "storage"
+      ],
+      "facilities": [
+        "D4"
+      ]
+    }
+  },
+  "facilities": {
+    "D3": {
+      "maintainer": "OLD",
+      "dependents": [
+        "P1",
+        "P2"
+      ]
+    },
+    "D4": {
+      "maintainer": "OLD",
+      "dependents": [
+        "P3"
+      ]
+    }
+  }
+}

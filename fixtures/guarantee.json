@@ -1,0 +1,32 @@
+{
+  "bond": "GB1",
+  "issuer": "B4",
+  "obligations": [
+    {
+      "ref": "L1",
+      "parcel": "P1",
+      "uses": [
+        "cultivation"
+      ],
+      "fen": 800000
+    },
+    {
+      "ref": "L2",
+      "parcel": "P2",
+      "uses": [
+        "storage"
+      ],
+      "fen": 660000
+    },
+    {
+      "ref": "L3",
+      "facility": "D3",
+      "parcels": [
+        "P1",
+        "P2"
+      ],
+      "fen": 300000
+    }
+  ],
+  "effectiveRule": "单独的地块义务在地块书面接管且对应验收无待核时可申请解除，共用义务须依赖地块均有生效的维护承接。"
+}
