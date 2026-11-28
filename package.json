@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node sim/partner.mjs",
+    "serve": "node src/main.mjs",
     "test": "node --test test/*.test.mjs"
   }
 }
