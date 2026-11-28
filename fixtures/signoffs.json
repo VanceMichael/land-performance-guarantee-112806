@@ -77,5 +77,40 @@
       "storage"
     ],
     "acceptOn": "2026-12-14"
+  },
+  {
+    "id": "OP9",
+    "operator": "OP2",
+    "parcel": "P2",
+    "uses": [
+      "storage"
+    ],
+    "acceptOn": "2026-12-16"
+  },
+  {
+    "id": "OP10",
+    "operator": "OP2",
+    "facility": "D3",
+    "uses": [
+      "cultivation"
+    ],
+    "maintenanceHours": [
+      "15:00",
+      "19:00"
+    ],
+    "acceptOn": "2026-12-17"
+  },
+  {
+    "id": "OP11",
+    "operator": "OP2",
+    "facility": "D3",
+    "uses": [
+      "storage"
+    ],
+    "maintenanceHours": [
+      "18:00",
+      "21:00"
+    ],
+    "acceptOn": "2026-12-18"
   }
 ]

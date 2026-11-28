@@ -37,7 +37,18 @@
       "dependents": [
         "P1",
         "P2"
-      ]
+      ],
+      "requiredHours": {
+        "cultivation": [
+          "07:00",
+          "20:00"
+        ],
+        "storage": [
+          "09:00",
+          "21:00"
+        ]
+      },
+      "localTimeZone": "Asia/Shanghai"
     },
     "D4": {
       "maintainer": "OLD",
