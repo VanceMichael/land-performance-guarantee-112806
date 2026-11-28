@@ -35,6 +35,30 @@
     "acceptOn": "2026-12-14"
   },
   {
+    "id": "OP6",
+    "operator": "OP1",
+    "facility": "D3",
+    "uses": [
+      "cultivation"
+    ],
+    "maintenanceHours": [
+      "08:00",
+      "17:00"
+    ]
+  },
+  {
+    "id": "OP7",
+    "operator": "OP2",
+    "facility": "D3",
+    "uses": [
+      "storage"
+    ],
+    "maintenanceHours": [
+      "09:00",
+      "18:30"
+    ]
+  },
+  {
     "id": "IN8",
     "facility": "D4",
     "uses": [
